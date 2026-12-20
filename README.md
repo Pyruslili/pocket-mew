@@ -101,7 +101,7 @@ Issue 里讲你的板子型号和卡点；PR 也欢迎，尤其是「我换了�
 
 ## 许可
 
-MIT.
+MITNC-1.0. See [`LICENSE`](LICENSE).
 Use it, modify it, connect it to your own agent, or build a different body around it.
 If open-source work helped you raise your cat, consider letting your version out of the house someday too.
 
